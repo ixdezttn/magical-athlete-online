@@ -1,0 +1,58 @@
+============================================================
+  🎨 胡鬧魔法運動員 Online - 角色與地圖圖片自行替換說明
+============================================================
+
+所有遊戲圖片都集中放在本資料夾（public/images/），無需修改任何程式碼即可替換！
+替換檔案後，只要重新整理瀏覽器網頁（Ctrl + F5）就會立即生效。
+
+------------------------------------------------------------
+一、替換 36 位選手圖片（資料夾：public/images/athletes/）
+------------------------------------------------------------
+只要準備任意正方形或近正方形圖片（建議比例約 1:1，PNG / JPG 皆可），
+命名為對應的英文檔名並覆蓋進 public/images/athletes/ 即可：
+
+  01 煉金術士     -> alchemist.png
+  02 芭芭雅嘎     -> baba-yaga.png
+  03 香蕉         -> banana.png
+  04 飛艇         -> blimp.png
+  05 半人馬       -> centaur.png
+  06 啦啦隊長     -> cheerleader.png
+  07 教練         -> coach.png
+  08 模仿貓       -> copycat.png
+  09 骰子商人     -> dicemonger.png
+  10 決鬥家       -> duelist.png
+  11 蛋蛋         -> egg.png
+  12 人字拖       -> flip-flop.png
+  13 天才         -> genius.png
+  14 黏液怪       -> gunk.png
+  15 野兔         -> hare.png
+  16 起哄者       -> heckler.png
+  17 巨嬰         -> huge-baby.png
+  18 催眠師       -> hypnotist.png
+  19 尺蠖         -> inchworm.png
+  20 跟班         -> lackey.png
+  21 跳跳蟾蜍     -> leaptoad.png
+  22 大長腿       -> legs.png
+  23 可愛的倒霉蛋 -> lovable-loser.png
+  24 魔術師       -> magician.png
+  25 幕後軍師     -> mastermind.png
+  26 大嘴怪       -> mouth.png
+  27 派對動物     -> party-animal.png
+  28 火箭科學家   -> rocket-scientist.png
+  29 浪漫家       -> romantic.png
+  30 蹭蹭怪       -> scoocher.png
+  31 西西弗斯     -> sisyphus.png
+  32 船長         -> skipper.png
+  33 較真怪       -> stickler.png
+  34 吸盤魚       -> suckerfish.png
+  35 電燈泡       -> third-wheel.png
+  36 雙胞胎       -> twin.png
+
+（進階：若想改用 JPG 副檔名或自訂網址，也可打開 shared/athletes.ts 修改該角色的 image 欄位。）
+
+------------------------------------------------------------
+二、替換地圖中央主視覺圖片（資料夾：public/images/maps/）
+------------------------------------------------------------
+  Map 1 輕鬆路線 (MILD MILE) 中央橫幅  -> map1.jpg
+  Map 2 狂野路線 (WILD WILDS) 中央橫幅 -> map2.jpg
+  終點獎盃拱門圖示                     -> finish-arch.jpg
